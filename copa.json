@@ -1,0 +1,23 @@
+[
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-26 21:29:57",
+    "file": "copa.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-26 21:33:43",
+    "file": "copa.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-02-26 21:44:33",
+    "file": "copa.js",
+    "line": 3,
+    "column": 5
+  }
+]

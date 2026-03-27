@@ -1,0 +1,79 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-19 21:44:49",
+    "file": "maiordetres.js",
+    "line": 2,
+    "column": 9
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-19 21:44:58",
+    "file": "maiordetres.js",
+    "line": 2,
+    "column": 18
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-19 21:45:54",
+    "file": "maiordetres.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-19 21:51:32",
+    "file": "maiordetres.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-19 21:55:12",
+    "file": "maiordetres.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-03-19 21:58:55",
+    "file": "maiordetres.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-19 22:00:24",
+    "file": "maiordetres.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-19 22:00:45",
+    "file": "maiordetres.js",
+    "line": 7,
+    "column": 6
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-19 22:01:23",
+    "file": "maiordetres.js",
+    "line": 8,
+    "column": 5
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-03-19 22:01:36",
+    "file": "maiordetres.js",
+    "line": 9,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-19 22:01:43",
+    "file": "maiordetres.js",
+    "line": 10,
+    "column": 5
+  }
+]

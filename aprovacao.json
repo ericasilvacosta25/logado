@@ -1,0 +1,233 @@
+[
+  {
+    "keyword": "parseFloat",
+    "timestamp": "2026-03-05 19:41:21",
+    "file": "aprovacao.js",
+    "line": 1,
+    "column": 13
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-05 19:54:06",
+    "file": "aprovacao.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-05 19:57:37",
+    "file": "aprovacao.js",
+    "line": 7,
+    "column": 2
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-05 20:00:02",
+    "file": "aprovacao.js",
+    "line": 7,
+    "column": 5
+  },
+  {
+    "keyword": "parseFloat",
+    "timestamp": "2026-03-05 20:03:19",
+    "file": "aprovacao.js",
+    "line": 1,
+    "column": 13
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-05 20:03:19",
+    "file": "aprovacao.js",
+    "line": 1,
+    "column": 24
+  },
+  {
+    "keyword": "parseFloat",
+    "timestamp": "2026-03-05 20:03:36",
+    "file": "aprovacao.js",
+    "line": 2,
+    "column": 13
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-05 20:03:36",
+    "file": "aprovacao.js",
+    "line": 2,
+    "column": 24
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-05 20:06:17",
+    "file": "aprovacao.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-05 20:17:05",
+    "file": "aprovacao.js",
+    "line": 7,
+    "column": 6
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-05 20:17:49",
+    "file": "aprovacao.js",
+    "line": 8,
+    "column": 5
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-05 20:19:51",
+    "file": "aprovacao.js",
+    "line": 7,
+    "column": 6
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-05 20:23:48",
+    "file": "aprovacao.js",
+    "line": 8,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-05 20:23:57",
+    "file": "aprovacao.js",
+    "line": 8,
+    "column": 12
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-05 20:25:45",
+    "file": "aprovacao.js",
+    "line": 11,
+    "column": 5
+  },
+  {
+    "keyword": "do",
+    "timestamp": "2026-03-05 20:26:20",
+    "file": "aprovacao.js",
+    "line": 9,
+    "column": 2
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-03-05 20:27:04",
+    "file": "aprovacao.js",
+    "line": 10,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-05 20:27:24",
+    "file": "aprovacao.js",
+    "line": 11,
+    "column": 5
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-05 20:27:57",
+    "file": "aprovacao.js",
+    "line": 10,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-05 20:28:30",
+    "file": "aprovacao.js",
+    "line": 11,
+    "column": 5
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-03-05 20:29:23",
+    "file": "aprovacao.js",
+    "line": 12,
+    "column": 1
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-03-05 20:30:11",
+    "file": "aprovacao.js",
+    "line": 12,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-05 20:32:50",
+    "file": "aprovacao.js",
+    "line": 10,
+    "column": 1
+  },
+  {
+    "keyword": "parseFloat",
+    "timestamp": "2026-03-05 20:34:24",
+    "file": "aprovacao.js",
+    "line": 10,
+    "column": 18
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-05 20:44:22",
+    "file": "aprovacao.js",
+    "line": 16,
+    "column": 1
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-05 20:44:48",
+    "file": "aprovacao.js",
+    "line": 16,
+    "column": 1
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-05 21:25:08",
+    "file": "aprovacao.js",
+    "line": 1,
+    "column": 21
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-03-05 21:28:52",
+    "file": "aprovacao.js",
+    "line": 17,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-05 21:28:58",
+    "file": "aprovacao.js",
+    "line": 18,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-06 19:46:30",
+    "file": "aprovacao.js",
+    "line": 11,
+    "column": 9
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-06 19:51:43",
+    "file": "aprovacao.js",
+    "line": 25,
+    "column": 2
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-06 19:52:17",
+    "file": "aprovacao.js",
+    "line": 25,
+    "column": 2
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-06 20:19:26",
+    "file": "aprovacao.js",
+    "line": 2,
+    "column": 41
+  }
+]

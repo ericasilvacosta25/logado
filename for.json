@@ -1,0 +1,37 @@
+[
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-20 21:23:06",
+    "file": "for.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-20 21:29:58",
+    "file": "for.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-20 21:36:07",
+    "file": "for.js",
+    "line": 8,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-02-20 21:37:39",
+    "file": "for.js",
+    "line": 9,
+    "column": 27
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-02-20 21:40:40",
+    "file": "for.js",
+    "line": 1,
+    "column": 12
+  }
+]

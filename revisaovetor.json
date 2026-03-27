@@ -1,0 +1,58 @@
+[
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-26 19:39:59",
+    "file": "revisaovetor.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-26 19:42:33",
+    "file": "revisaovetor.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-26 19:46:24",
+    "file": "revisaovetor.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-26 19:48:10",
+    "file": "revisaovetor.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 19:54:13",
+    "file": "revisaovetor.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 19:56:02",
+    "file": "revisaovetor.js",
+    "line": 4,
+    "column": 18
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 19:56:34",
+    "file": "revisaovetor.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-26 20:48:05",
+    "file": "revisaovetor.js",
+    "line": 2,
+    "column": 1
+  }
+]

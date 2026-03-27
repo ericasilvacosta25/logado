@@ -1,0 +1,51 @@
+[
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-06 22:11:35",
+    "file": "jogos1.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-06 22:17:08",
+    "file": "jogos1.js",
+    "line": 2,
+    "column": 13
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-06 22:21:01",
+    "file": "jogos1.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-06 22:26:31",
+    "file": "jogos1.js",
+    "line": 2,
+    "column": 9
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-06 22:26:54",
+    "file": "jogos1.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-06 22:27:15",
+    "file": "jogos1.js",
+    "line": 6,
+    "column": 9
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-06 22:27:49",
+    "file": "jogos1.js",
+    "line": 8,
+    "column": 19
+  }
+]

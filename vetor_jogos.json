@@ -1,0 +1,44 @@
+[
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 20:23:06",
+    "file": "vetor_jogos.js",
+    "line": 2,
+    "column": 4
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 20:24:46",
+    "file": "vetor_jogos.js",
+    "line": 3,
+    "column": 8
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 20:25:05",
+    "file": "vetor_jogos.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 20:25:05",
+    "file": "vetor_jogos.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-12 20:26:13",
+    "file": "vetor_jogos.js",
+    "line": 2,
+    "column": 17
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 20:42:53",
+    "file": "vetor_jogos.js",
+    "line": 8,
+    "column": 1
+  }
+]

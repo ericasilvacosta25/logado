@@ -1,0 +1,51 @@
+[
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-20 20:05:18",
+    "file": "troca.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-20 20:08:04",
+    "file": "troca.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-03-20 20:13:18",
+    "file": "troca.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-20 20:27:20",
+    "file": "troca.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-20 20:27:21",
+    "file": "troca.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-20 20:27:22",
+    "file": "troca.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-20 20:34:25",
+    "file": "troca.js",
+    "line": 6,
+    "column": 1
+  }
+]

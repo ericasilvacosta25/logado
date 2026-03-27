@@ -1,0 +1,65 @@
+[
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-20 19:45:13",
+    "file": "espalhamentominimo.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-20 19:45:46",
+    "file": "espalhamentominimo.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-20 19:46:17",
+    "file": "espalhamentominimo.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "Math",
+    "timestamp": "2026-03-20 19:46:40",
+    "file": "espalhamentominimo.js",
+    "line": 2,
+    "column": 7
+  },
+  {
+    "keyword": "max",
+    "timestamp": "2026-03-20 19:47:43",
+    "file": "espalhamentominimo.js",
+    "line": 2,
+    "column": 12
+  },
+  {
+    "keyword": "Math",
+    "timestamp": "2026-03-20 19:48:30",
+    "file": "espalhamentominimo.js",
+    "line": 2,
+    "column": 7
+  },
+  {
+    "keyword": "min",
+    "timestamp": "2026-03-20 19:48:57",
+    "file": "espalhamentominimo.js",
+    "line": 2,
+    "column": 12
+  },
+  {
+    "keyword": "Math",
+    "timestamp": "2026-03-20 19:49:25",
+    "file": "espalhamentominimo.js",
+    "line": 2,
+    "column": 7
+  },
+  {
+    "keyword": "min",
+    "timestamp": "2026-03-20 19:49:39",
+    "file": "espalhamentominimo.js",
+    "line": 2,
+    "column": 12
+  }
+]

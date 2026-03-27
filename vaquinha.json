@@ -1,0 +1,37 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-12 19:45:55",
+    "file": "vaquinha.js",
+    "line": 3,
+    "column": 16
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 19:46:35",
+    "file": "vaquinha.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "parseFloat",
+    "timestamp": "2026-03-12 19:53:37",
+    "file": "vaquinha.js",
+    "line": 5,
+    "column": 16
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-12 19:55:07",
+    "file": "vaquinha.js",
+    "line": 8,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 20:06:37",
+    "file": "vaquinha.js",
+    "line": 9,
+    "column": 1
+  }
+]

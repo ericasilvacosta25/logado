@@ -1,0 +1,93 @@
+[
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:42:50",
+    "file": "inser.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-25 20:42:50",
+    "file": "inser.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "undefined",
+    "timestamp": "2026-03-25 20:42:50",
+    "file": "inser.js",
+    "line": 2,
+    "column": 21
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-25 20:43:01",
+    "file": "inser.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:43:01",
+    "file": "inser.js",
+    "line": 3,
+    "column": 6
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:43:01",
+    "file": "inser.js",
+    "line": 3,
+    "column": 6
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-25 20:43:01",
+    "file": "inser.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-25 20:43:19",
+    "file": "inser.js",
+    "line": 11,
+    "column": 1
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-25 20:43:19",
+    "file": "inser.js",
+    "line": 12,
+    "column": 1
+  },
+  {
+    "keyword": "undefined",
+    "timestamp": "2026-03-25 20:43:19",
+    "file": "inser.js",
+    "line": 12,
+    "column": 25
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 20:43:39",
+    "file": "inser.js",
+    "line": 13,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 20:43:55",
+    "file": "inser.js",
+    "line": 14,
+    "column": 1
+  },
+  {
+    "keyword": "join",
+    "timestamp": "2026-03-25 20:43:55",
+    "file": "inser.js",
+    "line": 14,
+    "column": 38
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:18:09",
+    "file": "funcaosoma.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 21:19:16",
+    "file": "funcaosoma.js",
+    "line": 2,
+    "column": 14
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:21:37",
+    "file": "funcaosoma.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:33:05",
+    "file": "funcaosoma.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:33:55",
+    "file": "funcaosoma.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:40:40",
+    "file": "funcaosoma.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 21:40:40",
+    "file": "funcaosoma.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "function",
+    "timestamp": "2026-03-25 21:40:40",
+    "file": "funcaosoma.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "return",
+    "timestamp": "2026-03-25 21:40:40",
+    "file": "funcaosoma.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-25 21:50:04",
+    "file": "funcaosoma.js",
+    "line": 13,
+    "column": 13
+  },
+  {
+    "keyword": "switch",
+    "timestamp": "2026-03-25 21:55:24",
+    "file": "funcaosoma.js",
+    "line": 16,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:56:43",
+    "file": "funcaosoma.js",
+    "line": 18,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 21:57:04",
+    "file": "funcaosoma.js",
+    "line": 18,
+    "column": 26
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:57:47",
+    "file": "funcaosoma.js",
+    "line": 20,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 21:58:08",
+    "file": "funcaosoma.js",
+    "line": 20,
+    "column": 29
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:58:34",
+    "file": "funcaosoma.js",
+    "line": 22,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 21:58:57",
+    "file": "funcaosoma.js",
+    "line": 22,
+    "column": 35
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 21:59:16",
+    "file": "funcaosoma.js",
+    "line": 24,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 21:59:37",
+    "file": "funcaosoma.js",
+    "line": 24,
+    "column": 31
+  },
+  {
+    "keyword": "toFixed",
+    "timestamp": "2026-03-25 22:00:24",
+    "file": "funcaosoma.js",
+    "line": 20,
+    "column": 28
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:00:57",
+    "file": "funcaosoma.js",
+    "line": 26,
+    "column": 9
+  }
+]
